@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maid Registration</title>
+     <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<h2>Maid Registration Form</h2>
+
+<form action="maid_register.php" method="post">
+
+    <label>Full Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="text" name="phone" required><br><br>
+
+    <label>City:</label><br>
+    <input type="text" name="city"><br><br>
+
+    <label>Service Type:</label><br>
+    <select name="service">
+        <option>Cleaning</option>
+        <option>Cooking</option>
+        <option>Babysitting</option>
+    </select><br><br>
+
+    <label>Experience (Years):</label><br>
+    <input type="number" name="experience"><br><br>
+
+    <label>Availability:</label><br>
+    <select name="availability">
+        <option>Full Time</option>
+        <option>Part Time</option>
+    </select><br><br>
+
+    <button type="submit">Register</button>
+
+</form>
+
+</body>
+</html>
